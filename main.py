@@ -720,6 +720,10 @@ async def help_command(ctx):
 # START
 # =====================================
 
+import os
+
+TOKEN = os.getenv("DISCORD_TOKEN")
+
 if not TOKEN:
     raise RuntimeError(
         "DISCORD_TOKEN is missing. Set it in your hosting environment."
