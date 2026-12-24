@@ -721,7 +721,7 @@ async def help_command(ctx):
 # =====================================
 
 import os
-
+MTU1NzM1ODE4NDMxNjgwMTA3NQ.G_nUjv.CzwE1KA7LDEOchy9pSPWaKa9AwhLj5qVRiqe3A
 TOKEN = os.getenv("DISCORD_TOKEN")
 
 if not TOKEN:
